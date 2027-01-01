@@ -1,5 +1,5 @@
 plugins {
-    kotlin("jvm") version "2.2.0"
+    kotlin("jvm") version "2.5.0"
 }
 
 group = "io.github.yamin8000.quera"

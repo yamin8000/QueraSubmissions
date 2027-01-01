@@ -4,7 +4,7 @@ This repo is a compilation of my submissions to [Quera.org](https://quera.org) q
 
 | Code | Quera Link | Quera name | Language |
 |:-:|:-:|:-:|:-:|
-| [NumbersSumAndLength_276.java](/src/main/java/NumbersSumAndLength_276.java) | [276](https://quera.org/problemset/276) | طول و مجموع ارقام | Java |
+| [NumbersSumAndLength_276.java](/src/main/java/NumbersSumAndLength_276.java) | [276](https://quera.org/problemset/276) | طول و مجموع ارقام ‏ | Java |
 | [ComplexCalculation_279.cpp](/CPP/ComplexCalculation_279.cpp) | [279](https://quera.org/problemset/279) | محاسبه‌ی پیچیده | C++ |
 | [Pythagoras_280.java](/src/main/java/Pythagoras_280.java) | [280](https://quera.org/problemset/280) | اعداد فیثاغورثی | Java |
 | [PerfectNumber_282.cpp](/CPP/PerfectNumber_282.cpp) | [282](https://quera.org/problemset/282) | کامل بودن یا نبودن | C++ |
@@ -77,6 +77,7 @@ This repo is a compilation of my submissions to [Quera.org](https://quera.org) q
 | [Floor_31025.c](/other/Floor_31025.c) | [31025](https://quera.org/problemset/31025) | صبا و سوال ساده | Other |
 | [Zeyni_33023.java](/src/main/java/Zeyni_33023.java) | [33023](https://quera.org/problemset/33023) | زینی | Java |
 | [Divisors_33045.kt](/src/main/kotlin/Divisors_33045.kt) | [33045](https://quera.org/problemset/33045) | مقسوم‌علیه‌های دردسرساز | Kotlin |
+| [light_49028.rs](/rust/main_cargo/src/light_49028.rs) | [49028](https://quera.org/problemset/49028) | کلید چراغ ‏ | Rust |
 | [report_49535.rs](/rust/main_cargo/src/report_49535.rs) | [49535](https://quera.org/problemset/49535) | گزارش کار | Rust |
 | [Grade_51865.kt](/src/main/kotlin/Grade_51865.kt) | [51865](https://quera.org/problemset/51865) | بهداشت و سلامت | Kotlin |
 | [AlphaCentauri_66859.java](/src/main/java/AlphaCentauri_66859.java) | [66859](https://quera.org/problemset/66859) | آلفا قنطورس | Java |

@@ -4,6 +4,9 @@ import kotlinx.coroutines.runBlocking
 import kotlinx.coroutines.withContext
 import okhttp3.OkHttpClient
 import okhttp3.Request
+import org.jsoup.Jsoup
+import org.w3c.dom.Document
+import org.w3c.dom.html.HTMLDocument
 import java.io.File
 import java.nio.file.Files
 import java.nio.file.Paths
@@ -125,14 +128,11 @@ private fun getTitle(
     url: String
 ): String {
     println("Getting $url title")
-    return (client.newCall(Request.Builder().url(url).build())
+    val body = client.newCall(Request.Builder().url(url).build())
         .execute()
         .body
         .string()
-        .substringAfter("<title>")
-        .substringBefore("</title>")
-        .split("|")
-        .first()
-        .replace("\u200F", "")
-        .trim())
+    val document = Jsoup.parse(body)
+    val title = document.title().split("|").first()
+    return title.trim()
 }

@@ -6,10 +6,6 @@ plugins {
 group = "io.github.yamin8000"
 version = "1.0.0"
 
-repositories {
-    mavenCentral()
-}
-
 dependencies {
     implementation("org.jetbrains.kotlin:kotlin-stdlib-jdk8")
 }

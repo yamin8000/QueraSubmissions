@@ -6,9 +6,9 @@ bool is_perfect(int input) {
 	else {
 		int temp = (input / 2) + 1;
 		int sum = 1;
-		for (int index = 2; index < temp; index++) {
-			if (input % index == 0)
-				sum += index;
+		for (int _index = 2; _index < temp; _index++) {
+			if (input % _index == 0)
+				sum += _index;
 		}
 		if (sum == input) return true;
 		else return false;
